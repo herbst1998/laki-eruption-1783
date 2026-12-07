@@ -1,0 +1,1 @@
+Place the three course ModE-RA ensemble-mean NetCDF files and exercise3_predictors.txt here. Obtain them from the Climatology III course materials (University of Bern). Original AOD reconstruction provenance is unresolved. Do not redistribute course inputs without permission. The R script matches filenames by ensmean_temp2_abs, ensmean_slp_abs and ensmean_totprec_abs.
